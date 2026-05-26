@@ -1,0 +1,120 @@
+.page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fff0f5 0%, #ffe4ef 50%, #fce4ec 100%);
+  padding: 24px 16px;
+  position: relative;
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(233, 30, 140, 0.15), 0 2px 0 #ffb3d080;
+  padding: 32px 24px 36px;
+  max-width: 460px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  border: 1.5px solid #ffb3d050;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  color: #e91e8c;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  text-align: center;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.3rem, 5vw, 2rem);
+  color: #4a1942;
+  text-align: center;
+  font-style: italic;
+  margin: 0;
+}
+
+.sub {
+  font-size: 0.88rem;
+  color: #9c5080;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.imageWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 260px;
+  max-height: 50vh;
+  object-fit: contain;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(180, 0, 100, 0.12);
+}
+
+.caption {
+  font-size: 0.8rem;
+  color: #b06090;
+  text-align: center;
+  font-style: italic;
+  margin-top: -6px;
+}
+
+.musicNote {
+  font-size: 0.88rem;
+  color: #c060a0;
+  text-align: center;
+  background: #fff0f8;
+  border: 1.5px dashed #ffb3d0;
+  border-radius: 12px;
+  padding: 8px 16px;
+  width: 100%;
+}
+
+.btnNext {
+  background: linear-gradient(135deg, #ff80b3 0%, #e91e8c 100%);
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 16px 48px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 18px rgba(233, 30, 140, 0.35);
+  letter-spacing: 0.04em;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  min-height: 52px;
+  touch-action: manipulation;
+}
+
+.btnNext:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 8px 28px rgba(233, 30, 140, 0.45);
+}
+
+.btnNext:active { transform: scale(0.97); }
+
+.btnNext:disabled {
+  opacity: 0.8;
+  cursor: default;
+  transform: none;
+}
+
+@media (max-width: 400px) {
+  .card { padding: 24px 16px 28px; gap: 12px; }
+  .image { max-width: 220px; }
+}

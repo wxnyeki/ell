@@ -1,0 +1,37 @@
+.container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.heart {
+  position: absolute;
+  bottom: -60px;
+  color: var(--pink-300);
+  animation: floatUp linear infinite;
+  user-select: none;
+  will-change: transform, opacity;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(1) rotate(-10deg);
+    opacity: var(--start-opacity, 0.5);
+  }
+  20% {
+    transform: translateY(-20vh) scale(1.05) rotate(8deg);
+  }
+  50% {
+    transform: translateY(-52vh) scale(0.95) rotate(-6deg);
+  }
+  80% {
+    transform: translateY(-80vh) scale(1.02) rotate(10deg);
+    opacity: var(--start-opacity, 0.5);
+  }
+  100% {
+    transform: translateY(-110vh) scale(0.9) rotate(-4deg);
+    opacity: 0;
+  }
+}

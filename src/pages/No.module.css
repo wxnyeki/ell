@@ -1,0 +1,126 @@
+.page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f5f0f5 0%, #ece4ef 60%, #f0e4ec 100%);
+  padding: 24px 16px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(100, 30, 80, 0.12), 0 2px 0 #d4b3cc60;
+  padding: 32px 24px 36px;
+  max-width: 460px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  border: 1.5px solid #d4b3cc50;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  color: #a0408a;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  text-align: center;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.3rem, 5vw, 1.9rem);
+  color: #4a3042;
+  text-align: center;
+  font-style: italic;
+  margin: 0;
+}
+
+.imageWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 260px;
+  max-height: 48vh;
+  object-fit: contain;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(100, 30, 80, 0.12);
+}
+
+.caption {
+  font-size: 0.8rem;
+  color: #906070;
+  text-align: center;
+  font-style: italic;
+  margin-top: -6px;
+}
+
+.roasts {
+  background: #fdf0f8;
+  border: 1.5px dashed #d4b3cc;
+  border-radius: 14px;
+  padding: 12px 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.roasts p {
+  font-size: 0.85rem;
+  color: #7b4060;
+  text-align: center;
+  margin: 0;
+}
+
+.sub {
+  font-size: 0.88rem;
+  color: #7b5f6e;
+  text-align: center;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.btnTryAgain {
+  background: linear-gradient(135deg, #d4a0c0 0%, #a0408a 100%);
+  color: #fff;
+  font-size: 0.97rem;
+  font-weight: 700;
+  padding: 15px 28px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(100, 30, 80, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  min-height: 52px;
+  touch-action: manipulation;
+  text-align: center;
+}
+
+.btnTryAgain:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 8px 24px rgba(100, 30, 80, 0.32);
+}
+
+.btnTryAgain:active { transform: scale(0.97); }
+
+.footnote {
+  font-size: 0.76rem;
+  color: #b090a0;
+  text-align: center;
+  font-style: italic;
+}
+
+@media (max-width: 400px) {
+  .card { padding: 24px 16px 28px; gap: 12px; }
+  .image { max-width: 220px; }
+}
